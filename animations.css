@@ -24,7 +24,7 @@
         transform: translateX(-30px) translateY(-10px);
     }
 
-    88% {
+    85% {
         transform: translateX(-10px) translateY(6px);
     }
 
@@ -58,7 +58,7 @@
         transform: translateX(45px) translateY(12px);
     }
 
-    88% {
+    85% {
         transform: translateX(12px) translateY(-6px);
     }
 
@@ -67,24 +67,20 @@
     }
 }
 
-/* ── Fish animations ── */
+/* Fish animations */
 #one-fish {
     animation: swim-from-left 4s ease-in-out forwards 0s;
 }
-
-/* Total Time: 4s */
 
 #two-fish {
     animation: swim-from-left 3s ease-in-out both 2s;
 }
 
-/* Total Time: 5s */
 
 #red-fish {
     animation: swim-from-right 5s ease-in-out both 1s;
 }
 
-/* Total Time: 6s */
 
 /* Text fade in (after all fish settled at 6s) */
 @keyframes fade-in {
@@ -97,7 +93,7 @@
     }
 }
 
-/* Start invisible, fade in together at 6s */
+/* Start invisible, fade in at 6s */
 #line-one,
 #line-two,
 #line-three,
@@ -105,7 +101,7 @@
     opacity: 0;
 }
 
-/* ── Color change keyframes ── */
+/* Color change keyframes */
 @keyframes font-black-to-silver {
     0% {
         color: black;
@@ -148,9 +144,7 @@
 
 
 
-/* ── Per-line: fade in then color change ── */
-/* Each line fades in at 6s (1s duration → done at 7s) */
-/* Color changes chain starting at 7s, 1s each */
+/* Title fades in then color change */
 
 #line-one {
     animation:
@@ -178,17 +172,17 @@
 
 
 
-/* ── Cat in hat spin on book cover hover ── */
+/* Cat in hat spin on book cover hover*/
 @keyframes spin-pause-reverse {
     0% {
         transform: rotate(0deg);
     }
 
-    38% {
+    35% {
         transform: rotate(1800deg);
     }
 
-    52% {
+    55% {
         transform: rotate(1800deg);
     }
 
