@@ -1,8 +1,11 @@
 @font-face {
     font-family: 'Grinched';
     src: url('Grinched20-0YKd.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Chewy';
+    src: url('Chewy-Regular.ttf') format('truetype');
 }
 
 * {
@@ -16,23 +19,25 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: #f5f5f5;
-    background-color: #e0e0e0;
-    font-family: 'Grinched', Arial, sans-serif;
+    background-color: black;
 }
 
 .book-cover {
     width: 435px;
     height: 600px;
-    background-color: #fcf046;
+    background-color: yellow;
+    overflow: hidden;
+    position: relative;
 }
 
+/* Author and header */
 .author {
-    position: relative;
-    top: 25px;
-    left: 35px;
-    font-size: 70px;
-    color: #f3182e;
+    font-family: 'Grinched', Arial, sans-serif;
+    font-size: 80px;
+    font-style: bold;
+    color: red;
+    position: absolute;
+    left: 20px;
 }
 
 .author span {
@@ -42,20 +47,55 @@ body {
     left: 7px;
 }
 
+#cat-in-hat {
+    width: 75px;
+    position: absolute;
+    top: 20px;
+    right: 25px;
+}
+
+/*fish images */
+.fish-image {
+    width: 160px;
+}
+
+#one-fish {
+    position: absolute;
+    top: 110px;
+    left: 45px;
+
+}
+
+#two-fish {
+    position: absolute;
+    top: 230px;
+    left: 35px;
+
+}
+
+#red-fish {
+    position: absolute;
+    top: 330px;
+    left: 45px;
+    z-index: 1;
+}
+
+
+#blue-fish {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
 .book-title {
-    position: relative;
-    top: 35px;
-    left: 230px;
-    font-size: 40px;
-}
-.book-title p {
-    margin-bottom: 20px;
-}
-
-.book-title p:nth-child(2) {
-    position: relative;
-    left: 15px;
+    font-family: 'Chewy', Arial, sans-serif;
+    font-size: 50px;
+    position: absolute;
+    top: 120px;
+    right: 40px;
+    line-height: 2;
 }
 
 
-/* Animations */
+
